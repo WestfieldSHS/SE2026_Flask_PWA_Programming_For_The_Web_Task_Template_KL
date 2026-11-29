@@ -126,3 +126,26 @@ INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_ca
     'English',
     '247',
     'Sword and Shield');
+
+INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_cards, expansion)
+    VALUES(
+    'Brilliant Stars',
+    '',
+    '20',
+    "",
+    '',
+    'English',
+    '',
+    '');
+
+
+INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_cards, expansion)
+    VALUES(
+    '',
+    '',
+    '20',
+    "",
+    '',
+    'English',
+    '',
+    '');
