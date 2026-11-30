@@ -131,7 +131,7 @@ INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_ca
     VALUES(
     'Brilliant Stars',
     '',
-    '20',
+    '2022',
     "",
     '',
     'English',
