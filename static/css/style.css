@@ -26,7 +26,7 @@ nav {
 }
 
 nav img {
-  height: 100px;
+  height: 150px;
 }
 
 nav ul {
@@ -217,17 +217,17 @@ nav h1 {
 .btn-home {
   display: inline-block;
   padding: 0.75rem 2rem;
-  background: var(--primary-color, #2196f3);
-  color: white;
+  color: rgb(0, 0, 0);
   text-decoration: none;
   border-radius: 6px;
   transition: all 0.3s ease;
 }
 
 .btn-home:hover {
-  background: var(--primary-dark, #1976d2);
+  background: var(--primary-dark, #dd544d);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+  box-shadow: 0 4px 12px rgba(224, 57, 57, 0.3);
+  color:hsla(4, 87%, 56%, 0.941)
 }
 
 /* Form Styling */
@@ -294,7 +294,7 @@ nav h1 {
 }
 
 .btn-submit:hover {
-  background: var(--primary-dark, #1976d2);
+  background: var(--primary-dark, #b80000);
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
 }
