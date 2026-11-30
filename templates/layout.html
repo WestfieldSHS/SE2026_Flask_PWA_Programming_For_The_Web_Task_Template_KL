@@ -12,9 +12,13 @@
   </head>
 
   <body>
-    <main>
-      {% include "partials/menu.html" %} {% block content %}{% endblock %}
-    </main>
-    <script src="static/js/app.js"></script>
-  </body>
+  <div id="offline-banner" class="offline-banner" style="display: none;">
+    <p>⚠️ You are currently offline. Showing cached content.</p>
+  </div>
+
+  <main>
+    {% include "partials/menu.html" %} {% block content %}{% endblock %}
+  </main>
+  <script src="static/js/app.js"></script>
+</body>
 </html>
