@@ -11,7 +11,7 @@
     <link rel="icon" type="image/x-icon" href="static/images/favicon.png" />
   </head>
 
-  <body>
+  <body class="{% if session.get('subscribed') %}subscriber{% endif %}">
     <main>
       {% include "partials/menu.html" %} {% block content %}{% endblock %}
     </main>

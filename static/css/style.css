@@ -45,7 +45,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-  color: #14e6dd;
+  color: #e61414;
 }
 
 nav h1 {
@@ -76,7 +76,7 @@ nav h1 {
   border: 2px solid rgb(60, 63, 70);
   margin: auto;
   overflow: hidden;
-  height: 560px;
+  height: 590px;
   width: 255px;
 }
 
@@ -95,7 +95,7 @@ nav h1 {
 }
 
 .card-about {
-  height: 191px;
+  height: 225px;
   overflow-x: auto;
   overflow-y: hidden;
   border-bottom: 1px solid #000000;
@@ -373,4 +373,72 @@ nav h1 {
 .form-group input.error {
   border-color: #f44336;
   background: #ffebee;
+}
+
+/* ============================= */
+/* SUBSCRIBER POKEBALL ANIMATION */
+/* ============================= */
+
+.subscriber .btn,
+.subscriber .filter-buttons a {
+    position: relative;
+    overflow: visible;
+}
+
+
+/* Pokeball image */
+
+
+.subscriber .btn::after,
+.subscriber .filter-buttons a::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    background-image: url("/static/images/logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    left: 50%;
+    top: -45px;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transform: translateX(-50%) translateY(15px) scale(0.5);
+}
+
+/* Hover animation */
+.subscriber .btn:hover::after,
+.subscriber .filter-buttons a:hover::after {
+    animation: pokeballPop 0.5s ease-out forwards;
+
+
+    animation: pokeballPop 0.5s ease-out forwards;
+}
+
+/* Animation movement */
+
+@keyframes pokeballPop {
+
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(25px) scale(0.5);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(-20px) scale(1.2) rotate(0deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(-10) scale(1) rotate(0deg);
+    }
 }

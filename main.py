@@ -1,11 +1,13 @@
 from flask import Flask
 from flask import render_template
 from flask import request
+from flask import session
 import database_manager as dbHandler
 import sqlite3
 
-app = Flask(__name__)
 
+app = Flask(__name__)
+app.secret_key = "your-secret-key"
 @app.route("/index.html", methods=["GET"])
 @app.route("/", methods=["POST", "GET"])
 
@@ -36,6 +38,7 @@ def add():
         try:
             dbHandler.insertContact(email, name)
             # Success! Show confirmation
+            session['subscribed'] = True
             return render_template('/add.html', is_done=True)
 
         except sqlite3.IntegrityError:
