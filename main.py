@@ -7,7 +7,7 @@ import sqlite3
 
 
 app = Flask(__name__)
-app.secret_key = "your-secret-key"
+app.secret_key = "Subscribe"
 @app.route("/index.html", methods=["GET"])
 @app.route("/", methods=["POST", "GET"])
 
@@ -25,7 +25,6 @@ def index():
 def add():
     """
     Handle the contact form page.
-
     GET request: Display empty form
     POST request: Process form submission with error handling
     """

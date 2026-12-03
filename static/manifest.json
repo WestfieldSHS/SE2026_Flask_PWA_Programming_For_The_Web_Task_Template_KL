@@ -69,6 +69,13 @@
       "type": "image/png",
       "form_factor": "wide",
       "label": ""
+    },
+    {
+      "src": "image/pokeball.png",
+      "sizes": "348x348",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": ""
     }
   ]
 }
