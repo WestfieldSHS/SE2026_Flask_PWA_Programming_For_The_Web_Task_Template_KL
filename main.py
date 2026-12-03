@@ -43,7 +43,8 @@ def add():
 
         except sqlite3.IntegrityError:
             # Duplicate email - show error message
-            error_message = "This email address is already subscribed. Please use a different email."
+            error_message = "You're already subscribed!"
+            session['subscribed'] = True
             return render_template('/add.html', error=error_message, email=email, name=name)
 
     else:

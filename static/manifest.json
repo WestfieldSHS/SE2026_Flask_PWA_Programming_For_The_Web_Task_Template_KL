@@ -3,8 +3,8 @@
   "short_name": "PokeTCGSets",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f4fb69",
-  "theme_color": "#ffff80",
+  "background_color": "#ffffff",
+  "theme_color": "#e61414",
   "orientation": "landscape-primary",
   "icons": [
     {

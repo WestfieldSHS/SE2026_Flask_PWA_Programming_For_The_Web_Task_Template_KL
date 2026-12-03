@@ -333,23 +333,22 @@ nav h1 {
    ============================================ */
 
 .error-message {
-  background: #ffebee;
-  border-left: 4px solid #f44336;
+  background: #f3e416;
   padding: 1rem 1.5rem;
   margin-bottom: 1.5rem;
   border-radius: 6px;
-  animation: shake 0.5s ease-in-out;
+  animation: pulse 0.5s ease-in-out;
 }
 
 .error-message p {
-  color: #c62828;
+  color: #000000;
   margin: 0;
   font-weight: 500;
   font-size: 1rem;
 }
 
 /* Shake animation for errors */
-@keyframes shake {
+@keyframes pulse {
   0%,
   100% {
     transform: translateX(0);
@@ -371,7 +370,7 @@ nav h1 {
 
 /* Error state for inputs (optional enhancement) */
 .form-group input.error {
-  border-color: #f44336;
+  border-color: #f1f436;
   background: #ffebee;
 }
 
