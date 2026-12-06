@@ -54,6 +54,13 @@
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any"
+    },
+    {
+      "src": "images/pokeball.png",
+      "sizes": "348x348",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": ""
     }
   ],
   "screenshots": [
@@ -65,14 +72,7 @@
     },
     {
       "src": "icons/mobile_screenshot.png",
-      "sizes": "1080x1920",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": ""
-    },
-    {
-      "src": "image/pokeball.png",
-      "sizes": "348x348",
+      "sizes": "357x798",
       "type": "image/png",
       "form_factor": "wide",
       "label": ""
