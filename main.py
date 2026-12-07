@@ -13,8 +13,11 @@ app.secret_key = "Subscribe"
 
 def index():
     expansion = request.args.get('expansion')
+    sort = request.args.get('sort')
     if expansion:
         data = dbHandler.listSetByExpansion(expansion)
+    elif sort:
+        data = dbHandler.sortSetByCards(sort)
     else:
         data = dbHandler.listSet()
     

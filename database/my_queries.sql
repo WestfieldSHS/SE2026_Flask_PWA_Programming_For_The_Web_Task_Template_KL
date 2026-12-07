@@ -130,8 +130,31 @@ INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_ca
 INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_cards, expansion)
     VALUES(
     'Brilliant Stars',
-    '',
+    'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/pokemon/swsh09-brilliant-stars',
     '2022',
+    "Brilliant Stars is the ninth expansion of the Sword & Shield Series and includes Trainer Gallery cards. This set is themed around the Brilliant Stars mechanic.",
+    'https://tcgplayer-cdn.tcgplayer.com/set_icon/2948SWSH09BrilliantStars.png',
+    'English',
+    '172',
+    'Sword and Shield');
+
+
+INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_cards, expansion)
+    VALUES(
+    'Fusion Strike',
+    'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/pokemon/swsh08-fusion-strike',
+    '2021',
+    "Fusion Strike is the eighth main expansion in the Sword and Shield series. It introduces the Fusion Strike battle style, featuring powerful Pokémon such as Mew VMAX and Genesect V.",
+    'https://tcgplayer-cdn.tcgplayer.com/set_icon/2906SWSH08FusionStrike.png',
+    'English',
+    '264',
+    'Sword and Shield');
+
+    INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_cards, expansion)
+    VALUES(
+    '',
+    '',
+    '20',
     "",
     '',
     'English',
@@ -149,3 +172,4 @@ INSERT INTO sets(set_name, hyperlink, year, about, image, language, number_of_ca
     'English',
     '',
     '');
+
