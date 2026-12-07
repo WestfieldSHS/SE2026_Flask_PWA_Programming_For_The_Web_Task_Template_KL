@@ -13,6 +13,11 @@ def listSetByExpansion(expansion):
         data = cur.execute("SELECT * FROM sets WHERE expansion = ?", (expansion,)).fetchall()
     return data
 
+def listSetByNumber_Of_Cards(number_of_cards):
+    with sql.connect("database/data_source.db") as con:
+        cur = con.cursor()
+        data = cur.execute("SELECT * FROM sets where number_of_cards >= ?", (number_of_cards)).fetchall()
+    return data
 
 import sqlite3
 

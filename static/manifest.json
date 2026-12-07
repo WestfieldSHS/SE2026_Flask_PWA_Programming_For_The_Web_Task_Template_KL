@@ -1,6 +1,7 @@
 {
   "name": "Pokemon TCG Sets",
   "short_name": "PokeTCGSets",
+  "description": "Pokémon Trading Card Game Sets and more.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

@@ -17,6 +17,9 @@ def index():
         data = dbHandler.listSetByExpansion(expansion)
     else:
         data = dbHandler.listSet()
+    
+
+
     return render_template("/index.html", content=data)
 
 
